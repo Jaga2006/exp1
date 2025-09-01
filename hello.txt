@@ -1,2 +1,4 @@
 created GitHub account
 this is my first repo
+This is day1
+
